@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Stackly – Premium e-commerce. Shop smart, stack better." />
+<title>Stackly – Smart Shopping</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ════════════════════════════
+     SPLASH SCREEN
+════════════════════════════ -->
+<div id="splash">
+  <div>
+    <div class="sp-logo">Stack<em>ly</em></div>
+    <div class="sp-sub">Initializing Stackly…</div>
+  </div>
+  <div class="sp-track">
+    <div class="sp-fill" id="sp-fill"></div>
+  </div>
+</div>
+
+<!-- ════════════════════════════
+     APP WRAPPER
+════════════════════════════ -->
+<div id="app">
+
+  <!-- ─── NAVBAR ─── -->
+  <nav class="nav">
+    <div class="nav-logo" data-logo>Stack<em>ly</em></div>
+    <div class="nav-links">
+      <button class="nav-a on" data-nav="home">Home</button>
+      <button class="nav-a"    data-nav="#sec-categories">Products</button>
+      <button class="nav-a"    data-nav="#sec-about">About</button>
+      <button class="nav-a"    data-nav="#sec-blog">Blog</button>
+      <button class="nav-a"    data-nav="#sec-contact">Contact</button>
+      <button class="nav-login" data-nav="login">Login</button>
+      <button class="nav-signup" data-nav="signup">Sign Up</button>
+      <button class="nav-cart" id="nav-cart-btn" title="Cart">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span class="cart-count" id="cart-count">0</span>
+      </button>
+    </div>
+    <button class="burger" id="burger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mob-menu" id="mob-menu">
+    <button class="mob-a" data-mnav="home">Home</button>
+    <button class="mob-a" data-mnav="#sec-categories">Products</button>
+    <button class="mob-a" data-mnav="#sec-about">About</button>
+    <button class="mob-a" data-mnav="#sec-blog">Blog</button>
+    <button class="mob-a" data-mnav="#sec-contact">Contact</button>
+    <button class="mob-a" data-mnav="login">Login</button>
+    <button class="mob-a mob-signup" data-mnav="signup">Sign Up</button>
+  </div>
+
+  <!-- ════════════════════════════════════════════════════
+       HOME — single long-scroll page (all sections here)
+  ════════════════════════════════════════════════════ -->
+  <div id="site-home">
+
+    <!-- §1 HERO -->
+    <section id="sec-hero" class="hero">
+      <div class="hero-badge">✦ New Season Arrivals 2026</div>
+      <h1 class="hero-title">
+        Shop <span class="hl">Smarter.</span><br>
+        Stack <span class="hl2">Better.</span>
+      </h1>
+      <p class="hero-desc">
+        Discover premium products curated for your lifestyle. Electronics, fashion,
+        home — everything you love delivered fast to your door.
+      </p>
+      <div class="hero-btns">
+        <button class="btn btn-v"     data-nav="#sec-categories">Shop Now →</button>
+        <button class="btn btn-ghost" data-nav="#sec-about">Our Story</button>
+      </div>
+      <div class="hero-imgs">
+        <div class="h-card" data-nav="#sec-categories">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80&fm=webp" alt="Premium Watches" loading="lazy">
+          <div class="h-card-lbl">⌚ Premium Watches</div>
+        </div>
+        <div class="h-card" data-nav="#sec-categories">
+          <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=400&q=80&fm=webp" alt="Trending Footwear" loading="lazy">
+          <div class="h-card-lbl">👟 Trending Footwear</div>
+        </div>
+        <div class="h-card" data-nav="#sec-categories">
+          <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=400&q=80&fm=webp" alt="Tech and Gadgets" loading="lazy">
+          <div class="h-card-lbl">📷 Tech &amp; Gadgets</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- §2 STATS STRIP -->
+    <div class="stats-strip">
+      <div class="stat-itm"><div class="stat-n">50K+</div><div class="stat-l">Happy Customers</div></div>
+      <div class="stat-itm"><div class="stat-n">10K+</div><div class="stat-l">Products Listed</div></div>
+      <div class="stat-itm"><div class="stat-n">4.9★</div><div class="stat-l">Average Rating</div></div>
+      <div class="stat-itm"><div class="stat-n">24/7</div><div class="stat-l">Customer Support</div></div>
+    </div>
+
+    <!-- §3 CATEGORIES -->
+    <section id="sec-categories" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">Browse by Category</span>
+        <h2 class="sec-title">Shop by Category</h2>
+        <p class="sec-sub">Find exactly what you're looking for across our wide range of curated collections.</p>
+        <div class="cat-grid">
+          <div class="cat-card" data-nav="#sec-products"><div class="cat-ico">⌚</div><div class="cat-name">Watches</div><div class="cat-cnt">120+ items</div></div>
+          <div class="cat-card" data-nav="#sec-products"><div class="cat-ico">👟</div><div class="cat-name">Footwear</div><div class="cat-cnt">240+ items</div></div>
+          <div class="cat-card" data-nav="#sec-products"><div class="cat-ico">📱</div><div class="cat-name">Electronics</div><div class="cat-cnt">380+ items</div></div>
+          <div class="cat-card" data-nav="#sec-products"><div class="cat-ico">🎒</div><div class="cat-name">Bags</div><div class="cat-cnt">95+ items</div></div>
+          <div class="cat-card" data-nav="#sec-products"><div class="cat-ico">👕</div><div class="cat-name">Clothing</div><div class="cat-cnt">560+ items</div></div>
+          <div class="cat-card" data-nav="#sec-products"><div class="cat-ico">🏠</div><div class="cat-name">Home &amp; Living</div><div class="cat-cnt">200+ items</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- §4 FEATURED PRODUCTS -->
+    <section id="sec-products" class="sec alt-bg">
+      <div class="wrap">
+        <span class="eyebrow">Best Sellers</span>
+        <h2 class="sec-title">Featured Products</h2>
+        <p class="sec-sub">Hand-picked products loved by our community of 50,000+ happy shoppers.</p>
+        <div class="filter-row">
+          <button class="fc on">All</button>
+          <button class="fc">Watches</button>
+          <button class="fc">Footwear</button>
+          <button class="fc">Electronics</button>
+          <button class="fc">Clothing</button>
+          <button class="fc">Bags</button>
+        </div>
+        <div class="prod-grid">
+
+          <div class="prod-card">
+            <div class="prod-thumb">
+              <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80&fm=webp" alt="Titanium Watch" loading="lazy">
+              <div class="prod-badges"><span class="tag tag-hot">Hot</span></div>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Minimal Titanium Watch</div>
+              <div class="prod-price-row"><span class="prod-price">₹4,999</span><span class="prod-old">₹7,499</span></div>
+              <div class="prod-foot"><span class="prod-stars">★★★★★ 4.9</span>
+                <button class="btn btn-v btn-sm add-to-cart-btn"
+                  data-name="Minimal Titanium Watch"
+                  data-price="4999"
+                  data-img="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=80&q=60&fm=webp">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="prod-card">
+            <div class="prod-thumb">
+              <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=400&q=80&fm=webp" alt="Air Flow Sneakers" loading="lazy">
+              <div class="prod-badges"><span class="tag tag-new">New</span></div>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Air Flow Sneakers</div>
+              <div class="prod-price-row"><span class="prod-price">₹2,799</span><span class="prod-old">₹3,999</span></div>
+              <div class="prod-foot"><span class="prod-stars">★★★★☆ 4.7</span>
+                <button class="btn btn-v btn-sm add-to-cart-btn"
+                  data-name="Air Flow Sneakers"
+                  data-price="2799"
+                  data-img="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=80&q=60&fm=webp">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="prod-card">
+            <div class="prod-thumb">
+              <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=400&q=80&fm=webp" alt="Instant Camera" loading="lazy">
+              <div class="prod-badges"><span class="tag tag-sale">Sale</span></div>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Instant Film Camera</div>
+              <div class="prod-price-row"><span class="prod-price">₹6,499</span><span class="prod-old">₹9,000</span></div>
+              <div class="prod-foot"><span class="prod-stars">★★★★★ 5.0</span>
+                <button class="btn btn-v btn-sm add-to-cart-btn"
+                  data-name="Instant Film Camera"
+                  data-price="6499"
+                  data-img="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=80&q=60&fm=webp">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="prod-card">
+            <div class="prod-thumb">
+              <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=400&q=80&fm=webp" alt="Luxury Perfume" loading="lazy">
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Luxury Perfume Set</div>
+              <div class="prod-price-row"><span class="prod-price">₹3,199</span><span class="prod-old">₹4,500</span></div>
+              <div class="prod-foot"><span class="prod-stars">★★★★☆ 4.6</span>
+                <button class="btn btn-v btn-sm add-to-cart-btn"
+                  data-name="Luxury Perfume Set"
+                  data-price="3199"
+                  data-img="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=80&q=60&fm=webp">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="prod-card">
+            <div class="prod-thumb">
+              <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80&fm=webp" alt="Urban Runner" loading="lazy">
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Urban Runner Pro</div>
+              <div class="prod-price-row"><span class="prod-price">₹3,499</span><span class="prod-old">₹5,200</span></div>
+              <div class="prod-foot"><span class="prod-stars">★★★★★ 4.8</span>
+                <button class="btn btn-v btn-sm add-to-cart-btn"
+                  data-name="Urban Runner Pro"
+                  data-price="3499"
+                  data-img="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=80&q=60&fm=webp">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="prod-card">
+            <div class="prod-thumb">
+              <img src="https://images.unsplash.com/photo-1468495244123-6c6c332eeece?w=400&q=80&fm=webp" alt="UltraBook Laptop" loading="lazy">
+              <div class="prod-badges"><span class="tag tag-sale">Sale</span></div>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">UltraBook Laptop</div>
+              <div class="prod-price-row"><span class="prod-price">₹54,999</span><span class="prod-old">₹69,999</span></div>
+              <div class="prod-foot"><span class="prod-stars">★★★★☆ 4.5</span>
+                <button class="btn btn-v btn-sm add-to-cart-btn"
+                  data-name="UltraBook Laptop"
+                  data-price="54999"
+                  data-img="https://images.unsplash.com/photo-1468495244123-6c6c332eeece?w=80&q=60&fm=webp">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="prod-card">
+            <div class="prod-thumb">
+              <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=400&q=80&fm=webp" alt="Leather Bag" loading="lazy">
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Premium Leather Bag</div>
+              <div class="prod-price-row"><span class="prod-price">₹5,799</span><span class="prod-old">₹8,000</span></div>
+              <div class="prod-foot"><span class="prod-stars">★★★★★ 4.9</span>
+                <button class="btn btn-v btn-sm add-to-cart-btn"
+                  data-name="Premium Leather Bag"
+                  data-price="5799"
+                  data-img="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=80&q=60&fm=webp">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="prod-card">
+            <div class="prod-thumb">
+              <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80&fm=webp" alt="Classic Gold Watch" loading="lazy">
+              <div class="prod-badges"><span class="tag tag-hot">Hot</span></div>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Classic Gold Watch</div>
+              <div class="prod-price-row"><span class="prod-price">₹8,499</span><span class="prod-old">₹12,000</span></div>
+              <div class="prod-foot"><span class="prod-stars">★★★★☆ 4.6</span>
+                <button class="btn btn-v btn-sm add-to-cart-btn"
+                  data-name="Classic Gold Watch"
+                  data-price="8499"
+                  data-img="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=80&q=60&fm=webp">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- §5 HOT DEALS -->
+    <section id="sec-deals" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">Limited Time</span>
+        <h2 class="sec-title">Hot Deals</h2>
+        <p class="sec-sub">Grab these exclusive offers before they're gone. Massive discounts for a limited time only.</p>
+        <div class="deals-grid">
+          <div class="deal-card" data-404>
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700&q=80&fm=webp" alt="Footwear Deal" loading="lazy">
+            <div class="deal-over">
+              <div class="deal-tag">Up to 40% Off</div>
+              <div class="deal-title">New Arrivals Footwear</div>
+              <div class="deal-sub">Limited stock — ends tonight!</div>
+              <button class="btn btn-v btn-sm" data-404>Grab the Deal</button>
+            </div>
+          </div>
+          <div class="deal-card" data-404>
+            <img src="https://images.unsplash.com/photo-1468495244123-6c6c332eeece?w=700&q=80&fm=webp" alt="Electronics Deal" loading="lazy">
+            <div class="deal-over">
+              <div class="deal-tag">Flash Sale</div>
+              <div class="deal-title">Premium Electronics</div>
+              <div class="deal-sub">Starting at ₹999 only</div>
+              <button class="btn btn-am btn-sm" data-404>Shop Electronics</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- §6 WHY STACKLY -->
+    <section id="sec-features" class="sec alt-bg">
+      <div class="wrap">
+        <span class="eyebrow">Why Stackly</span>
+        <h2 class="sec-title">Built for the Modern Shopper</h2>
+        <p class="sec-sub">We go beyond just selling — we deliver exceptional experiences every single time.</p>
+        <div class="feat-grid">
+          <div class="feat-card"><div class="feat-ico">🚀</div><div class="feat-ttl">Lightning Fast Delivery</div><div class="feat-dsc">Orders delivered within 2–3 business days across India. Express delivery in select cities.</div></div>
+          <div class="feat-card"><div class="feat-ico">🔒</div><div class="feat-ttl">Secure Payments</div><div class="feat-dsc">256-bit SSL on all transactions. Pay via UPI, cards, wallets, or cash on delivery.</div></div>
+          <div class="feat-card"><div class="feat-ico">↩️</div><div class="feat-ttl">Easy Returns</div><div class="feat-dsc">Return within 30 days, no questions asked. Full refund guaranteed on every order.</div></div>
+          <div class="feat-card"><div class="feat-ico">🎖️</div><div class="feat-ttl">Genuine Products</div><div class="feat-dsc">100% authentic products sourced from verified brands and certified manufacturers.</div></div>
+          <div class="feat-card"><div class="feat-ico">💬</div><div class="feat-ttl">24/7 Support</div><div class="feat-dsc">Our team is available round the clock via chat, email, or phone to help you.</div></div>
+          <div class="feat-card"><div class="feat-ico">🎁</div><div class="feat-ttl">Rewards Program</div><div class="feat-dsc">Earn Stackly coins on every purchase. Redeem for exclusive discounts on future orders.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- §7 TESTIMONIALS -->
+    <section id="sec-testi" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">Testimonials</span>
+        <h2 class="sec-title">What Our Customers Say</h2>
+        <p class="sec-sub">Thousands of happy shoppers trust Stackly every day across India.</p>
+        <div class="testi-grid">
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-q">"Amazing quality and super-fast delivery! The watch arrived the next day and looked even better in person. Highly recommend Stackly!"</p>
+            <div class="testi-au"><div class="testi-av">P</div><div><div class="testi-nm">Priya Sharma</div><div class="testi-rl">Verified Buyer · Chennai</div></div></div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-q">"The return process was seamless. I got my refund within 48 hours, no hassle at all. Will definitely shop here again!"</p>
+            <div class="testi-au"><div class="testi-av">R</div><div><div class="testi-nm">Rahul Menon</div><div class="testi-rl">Verified Buyer · Bangalore</div></div></div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★☆</div>
+            <p class="testi-q">"Great selection at prices better than any other platform. Stackly is now my go-to shopping destination for everything!"</p>
+            <div class="testi-au"><div class="testi-av">A</div><div><div class="testi-nm">Anjali Krishnan</div><div class="testi-rl">Verified Buyer · Salem</div></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- §8 ABOUT -->
+    <section id="sec-about" class="sec alt-bg">
+      <div class="wrap">
+        <div class="about-grid">
+          <div class="about-img">
+            <img src="https://images.unsplash.com/photo-1472851294608-062f824d29cc?w=700&q=80&fm=webp" alt="Stackly team" loading="lazy">
+          </div>
+          <div>
+            <span class="eyebrow">Our Story</span>
+            <h2 class="sec-title">Passion for Products,<br>Purpose for People</h2>
+            <p class="sec-sub">Founded in 2022 in Chinna Thirupathi, Salem. Today we serve over 50,000 customers across India with an unwavering commitment to quality and authenticity.</p>
+            <p style="color:var(--text-sub);font-size:.94rem;line-height:1.78;margin-bottom:26px;">Our team handpicks every product to meet our high standards — from the warehouse to your doorstep, we're with you every step of the way.</p>
+            <div class="vals-grid">
+              <div class="val-card"><div class="val-ico">🌟</div><div class="val-ttl">Quality First</div><div class="val-dsc">Every product passes our 7-point quality check.</div></div>
+              <div class="val-card"><div class="val-ico">🌍</div><div class="val-ttl">Made for India</div><div class="val-dsc">Products tailored to Indian tastes and lifestyles.</div></div>
+              <div class="val-card"><div class="val-ico">💚</div><div class="val-ttl">Sustainability</div><div class="val-dsc">Eco-friendly packaging and carbon-neutral delivery.</div></div>
+              <div class="val-card"><div class="val-ico">🤝</div><div class="val-ttl">Community</div><div class="val-dsc">Supporting local artisans and small businesses.</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- §9 BLOG -->
+    <section id="sec-blog" class="sec">
+      <div class="wrap">
+        <span class="eyebrow">Stackly Blog</span>
+        <h2 class="sec-title">Stories &amp; Guides</h2>
+        <p class="sec-sub">Shopping tips, product reviews, lifestyle guides — your resource for smarter shopping.</p>
+        <div class="blog-grid">
+          <div class="blog-card" data-404>
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80&fm=webp" alt="Watches Blog" loading="lazy">
+            <div class="blog-body"><span class="tag tag-v">Watches</span><div class="blog-ttl">Top 10 Watches Under ₹5,000 in 2026</div><p class="blog-exc">Style without breaking the bank — we curated the finest timepieces combining elegance with affordability.</p><div class="blog-meta"><span>March 2026</span><span>·</span><span>5 min read</span></div></div>
+          </div>
+          <div class="blog-card" data-404>
+            <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=600&q=80&fm=webp" alt="Footwear Blog" loading="lazy">
+            <div class="blog-body"><span class="tag tag-v">Footwear</span><div class="blog-ttl">How to Choose the Perfect Running Shoes</div><p class="blog-exc">Pronation, arch support, cushioning — decoding all the jargon so you can pick the perfect pair.</p><div class="blog-meta"><span>February 2026</span><span>·</span><span>7 min read</span></div></div>
+          </div>
+          <div class="blog-card" data-404>
+            <img src="https://images.unsplash.com/photo-1468495244123-6c6c332eeece?w=600&q=80&fm=webp" alt="Tech Blog" loading="lazy">
+            <div class="blog-body"><span class="tag tag-v">Tech</span><div class="blog-ttl">Best Laptops for Students in 2026</div><p class="blog-exc">Budget picks to powerhouse machines — the best laptops that offer real value for every student.</p><div class="blog-meta"><span>January 2026</span><span>·</span><span>6 min read</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- §10 CONTACT -->
+    <section id="sec-contact" class="sec alt-bg">
+      <div class="wrap">
+        <span class="eyebrow">Get in Touch</span>
+        <h2 class="sec-title">Contact Us</h2>
+        <p class="sec-sub">Have a question, feedback, or partnership inquiry? We'd love to hear from you.</p>
+        <div class="contact-layout">
+          <div>
+            <div class="c-info-ttl">Let's Connect</div>
+            <div class="c-item"><div class="c-ico">📍</div><div><div class="c-lbl">Address</div><div class="c-val">Chinna Thirupathi, Salem,<br>Tamil Nadu, India</div></div></div>
+            <div class="c-item"><div class="c-ico">📧</div><div><div class="c-lbl">Email</div><div class="c-val"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="244c4148484b64575045474f485d0a4d4a">[email&#160;protected]</a></div></div></div>
+            <div class="c-item"><div class="c-ico">📞</div><div><div class="c-lbl">Phone</div><div class="c-val">+91 98765 43210</div></div></div>
+            <div class="c-item"><div class="c-ico">🕐</div><div><div class="c-lbl">Support Hours</div><div class="c-val">24/7 — We're always here</div></div></div>
+          </div>
+          <div class="c-form-card">
+            <div class="c-form-ttl">Send a Message</div>
+            <div class="f-row">
+              <div class="f-group"><label class="f-label" for="c-name">Full Name</label><input id="c-name" type="text" class="f-input" placeholder="Your name"></div>
+              <div class="f-group"><label class="f-label" for="c-email">Email</label><input id="c-email" type="email" class="f-input" placeholder="your@email.com"></div>
+            </div>
+            <div class="f-group"><label class="f-label" for="c-subject">Subject</label><input id="c-subject" type="text" class="f-input" placeholder="What's it about?"></div>
+            <div class="f-group"><label class="f-label" for="c-msg">Message</label><textarea id="c-msg" class="f-input" placeholder="Tell us more…"></textarea></div>
+            <button class="btn btn-v btn-full" data-404>Send Message</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- §11 NEWSLETTER -->
+    <section class="sec">
+      <div class="wrap">
+        <div class="news-box">
+          <span class="eyebrow">Stay Updated</span>
+          <h2 class="sec-title">Get Exclusive Deals in Your Inbox</h2>
+          <p style="color:var(--text-sub);font-size:.95rem;">Subscribe and be the first to know about new arrivals, flash sales, and exclusive offers.</p>
+          <div class="news-form">
+            <input type="email" class="news-inp" placeholder="Enter your email address">
+            <button class="btn btn-v" data-404>Subscribe</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- /site-home -->
+
+
+  <!-- ════════════════════════════════════════════════════
+       SEPARATE PAGE: LOGIN
+  ════════════════════════════════════════════════════ -->
+  <div class="page" id="pg-login">
+    <div class="auth-page">
+      <div class="auth-card">
+        <div class="auth-logo">Stack<em>ly</em></div>
+        <div class="auth-sub">Welcome back! Sign in to continue.</div>
+        <div class="role-tabs">
+          <button class="rtab on" id="login-tab-user"  data-rtab="login:user">👤 User</button>
+          <button class="rtab"    id="login-tab-admin" data-rtab="login:admin">🛡️ Admin</button>
+        </div>
+        <div class="f-group">
+          <label class="f-label" for="l-email">Email Address</label>
+          <input id="l-email" type="email" class="f-input" placeholder="your@email.com">
+        </div>
+        <div class="f-group" style="margin-bottom:20px;">
+          <label class="f-label" for="l-pass">Password</label>
+          <input id="l-pass" type="password" class="f-input" placeholder="••••••••">
+        </div>
+        <button class="btn btn-v btn-full" id="login-btn">Login as User</button>
+        <div class="auth-switch">Don't have an account? <a data-sw="signup">Sign up</a></div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ════════════════════════════════════════════════════
+       SEPARATE PAGE: SIGNUP
+  ════════════════════════════════════════════════════ -->
+  <div class="page" id="pg-signup">
+    <div class="signup-page">
+
+      <!-- ── LEFT BRANDING PANEL ── -->
+      <div class="signup-left">
+
+        <div class="sl-logo" data-logo>Stack<em>ly</em></div>
+
+        <div class="sl-badge">🎉 Join for Free — No Credit Card Needed</div>
+
+        <h2 class="sl-headline">
+          Your Smarter<br>
+          Shopping Starts<br>
+          <span class="sl-hl">Right Here.</span>
+        </h2>
+        <p class="sl-tagline">
+          Over 50,000 customers trust Stackly for genuine products,
+          lightning-fast delivery, and hassle-free returns.
+        </p>
+
+        <div class="sl-perks">
+          <div class="sl-perk">
+            <div class="sl-perk-ico">🎁</div>
+            <div>
+              <div class="sl-perk-ttl">₹200 Welcome Coins</div>
+              <div class="sl-perk-dsc">Credited instantly on your first order</div>
+            </div>
+          </div>
+          <div class="sl-perk">
+            <div class="sl-perk-ico">🚀</div>
+            <div>
+              <div class="sl-perk-ttl">Free Express Delivery</div>
+              <div class="sl-perk-dsc">On all orders above ₹499 across India</div>
+            </div>
+          </div>
+          <div class="sl-perk">
+            <div class="sl-perk-ico">↩️</div>
+            <div>
+              <div class="sl-perk-ttl">30-Day Easy Returns</div>
+              <div class="sl-perk-dsc">No questions asked, full refund guaranteed</div>
+            </div>
+          </div>
+          <div class="sl-perk">
+            <div class="sl-perk-ico">🔒</div>
+            <div>
+              <div class="sl-perk-ttl">100% Secure &amp; Private</div>
+              <div class="sl-perk-dsc">256-bit encryption on all your data</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sl-review">
+          <div class="sl-review-stars">★★★★★</div>
+          <p class="sl-review-txt">"Best shopping experience I've ever had. Products are genuine, delivery was next day, and the app is so smooth!"</p>
+          <div class="sl-review-author">
+            <div class="sl-review-av">P</div>
+            <div>
+              <div class="sl-review-name">Priya Sharma</div>
+              <div class="sl-review-loc">Verified Member · Salem</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sl-stats">
+          <div class="sl-stat"><span class="sl-stat-n">50K+</span><span class="sl-stat-l">Members</span></div>
+          <div class="sl-stat-div"></div>
+          <div class="sl-stat"><span class="sl-stat-n">4.9★</span><span class="sl-stat-l">Rating</span></div>
+          <div class="sl-stat-div"></div>
+          <div class="sl-stat"><span class="sl-stat-n">10K+</span><span class="sl-stat-l">Products</span></div>
+        </div>
+
+      </div>
+
+      <!-- ── RIGHT FORM PANEL ── -->
+      <div class="signup-right">
+        <div class="sr-wrap">
+
+          <!-- Header -->
+          <div class="sr-header">
+            <h3 class="sr-ttl">Create Your Account</h3>
+            <p class="sr-sub">Fill in your details below — takes less than 2 minutes.</p>
+          </div>
+
+          <!-- Role selector -->
+          <div class="sr-role-row">
+            <span class="sr-role-label">Sign up as</span>
+            <div class="role-tabs" style="flex:1;">
+              <button class="rtab on" id="signup-tab-user"  data-rtab="signup:user">👤 User</button>
+              <button class="rtab"    id="signup-tab-admin" data-rtab="signup:admin">🛡️ Admin</button>
+            </div>
+          </div>
+
+          <!-- Social sign-up -->
+          <div class="sr-socials">
+            <button class="sr-soc-btn" data-404>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+              Continue with Google
+            </button>
+            <button class="sr-soc-btn" data-404>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#1877F2"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              Continue with Facebook
+            </button>
+          </div>
+
+          <div class="sr-divider"><span>or create account with email</span></div>
+
+          <!-- Name row -->
+          <div class="f-row">
+            <div class="f-group">
+              <label class="f-label" for="s-fname">First Name <span class="f-req">*</span></label>
+              <input id="s-fname" type="text" class="f-input" placeholder="e.g. Priya" autocomplete="given-name">
+            </div>
+            <div class="f-group">
+              <label class="f-label" for="s-lname">Last Name <span class="f-req">*</span></label>
+              <input id="s-lname" type="text" class="f-input" placeholder="e.g. Sharma" autocomplete="family-name">
+            </div>
+          </div>
+
+          <!-- Email -->
+          <div class="f-group">
+            <label class="f-label" for="s-email">Email Address <span class="f-req">*</span></label>
+            <div class="f-input-wrap">
+              <span class="f-icon">✉</span>
+              <input id="s-email" type="email" class="f-input f-has-icon" placeholder="your@email.com" autocomplete="email">
+            </div>
+          </div>
+
+          <!-- Phone -->
+          <div class="f-group">
+            <label class="f-label" for="s-phone">Phone Number <span class="f-req">*</span></label>
+            <div class="f-input-wrap">
+              <span class="f-icon">📞</span>
+              <input id="s-phone" type="tel" class="f-input f-has-icon" placeholder="+91 98765 43210" autocomplete="tel">
+            </div>
+          </div>
+
+          <!-- Password row -->
+          <div class="f-row">
+            <div class="f-group">
+              <label class="f-label" for="s-pass">Password <span class="f-req">*</span></label>
+              <input id="s-pass" type="password" class="f-input" placeholder="Min. 8 characters" autocomplete="new-password">
+            </div>
+            <div class="f-group">
+              <label class="f-label" for="s-confirm">Confirm Password <span class="f-req">*</span></label>
+              <input id="s-confirm" type="password" class="f-input" placeholder="Repeat password" autocomplete="new-password">
+            </div>
+          </div>
+
+          <!-- Password strength hint -->
+          <div class="sr-pass-hint">
+            <span class="sr-hint-dot active"></span>
+            <span class="sr-hint-dot"></span>
+            <span class="sr-hint-dot"></span>
+            <span class="sr-hint-txt">Use 8+ characters with a mix of letters, numbers &amp; symbols</span>
+          </div>
+
+          <!-- Terms -->
+          <div class="sr-terms">
+            <input type="checkbox" id="s-terms" class="s-check">
+            <label for="s-terms">
+              I agree to Stackly's <a class="sform-link" data-404>Terms of Service</a>
+              and <a class="sform-link" data-404>Privacy Policy</a>.
+              I consent to receiving offers and updates via email.
+            </label>
+          </div>
+
+          <!-- Submit -->
+          <button class="btn btn-v btn-full sr-submit" id="signup-btn">
+            Create My Account →
+          </button>
+
+          <!-- Benefits strip -->
+          <div class="sr-benefits">
+            <span>✓ Free to join</span>
+            <span>✓ No spam ever</span>
+            <span>✓ Cancel anytime</span>
+          </div>
+
+          <!-- Switch to login -->
+          <div class="auth-switch" style="margin-top:18px;">
+            Already have an account? <a data-sw="login">Login here</a>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- ════════════════════════════════════════════════════
+       SEPARATE PAGE: USER DASHBOARD
+  ════════════════════════════════════════════════════ -->
+  <div class="page" id="pg-user-dash">
+    <div class="dash-page">
+      <div class="dash-top">
+        <div>
+          <div class="dash-greet">👋 Welcome back!</div>
+          <div class="dash-greet-sub">Here's what's happening with your orders.</div>
+        </div>
+        <div class="dash-acts">
+          <span class="role-pill">User Account</span>
+          <button class="btn btn-ghost btn-sm" data-logout>Logout</button>
+        </div>
+      </div>
+      <div class="dash-body">
+        <div class="dash-metrics">
+          <div class="m-card"><div class="m-ico">📦</div><div class="m-val">12</div><div class="m-lbl">Total Orders</div></div>
+          <div class="m-card"><div class="m-ico">🚚</div><div class="m-val">2</div><div class="m-lbl">In Transit</div></div>
+          <div class="m-card"><div class="m-ico">❤️</div><div class="m-val">8</div><div class="m-lbl">Wishlist Items</div></div>
+          <div class="m-card"><div class="m-ico">🪙</div><div class="m-val">350</div><div class="m-lbl">Stackly Coins</div></div>
+        </div>
+        <div class="d-sec-lbl">Recent Orders</div>
+        <div class="tbl-wrap">
+          <table class="d-table">
+            <thead><tr><th>Order ID</th><th>Product</th><th>Amount</th><th>Date</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>#STK-1021</td><td>Minimal Titanium Watch</td><td>₹4,999</td><td>20 Mar 2026</td><td><span class="st st-done">Delivered</span></td></tr>
+              <tr><td>#STK-1018</td><td>Air Flow Sneakers</td><td>₹2,799</td><td>15 Mar 2026</td><td><span class="st st-ship">Shipped</span></td></tr>
+              <tr><td>#STK-1015</td><td>Luxury Perfume Set</td><td>₹3,199</td><td>10 Mar 2026</td><td><span class="st st-done">Delivered</span></td></tr>
+              <tr><td>#STK-1009</td><td>Instant Film Camera</td><td>₹6,499</td><td>2 Mar 2026</td><td><span class="st st-proc">Processing</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="d-actions">
+          <button class="btn btn-v"     data-nav="#sec-categories">Continue Shopping</button>
+          <button class="btn btn-ghost" data-404>View All Orders</button>
+          <button class="btn btn-ghost" data-404>My Wishlist</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ════════════════════════════════════════════════════
+       SEPARATE PAGE: ADMIN DASHBOARD
+  ════════════════════════════════════════════════════ -->
+  <div class="page" id="pg-admin-dash">
+    <div class="dash-page">
+      <div class="dash-top admin-top">
+        <div>
+          <div class="dash-greet">🛡️ Admin Control Panel</div>
+          <div class="dash-greet-sub">Stackly Admin — Full Access Dashboard</div>
+        </div>
+        <div class="dash-acts">
+          <span class="role-pill admin">Admin Account</span>
+          <button class="btn btn-ghost btn-sm" data-logout>Logout</button>
+        </div>
+      </div>
+      <div class="dash-body">
+        <div class="dash-metrics">
+          <div class="m-card"><div class="m-ico">📊</div><div class="m-val amber">₹2.4L</div><div class="m-lbl">Total Revenue</div></div>
+          <div class="m-card"><div class="m-ico">🛒</div><div class="m-val amber">348</div><div class="m-lbl">Total Orders</div></div>
+          <div class="m-card"><div class="m-ico">👥</div><div class="m-val amber">1,204</div><div class="m-lbl">Registered Users</div></div>
+          <div class="m-card"><div class="m-ico">📦</div><div class="m-val amber">10,240</div><div class="m-lbl">Products Listed</div></div>
+        </div>
+        <div class="d-sec-lbl">Recent Orders — All Users</div>
+        <div class="tbl-wrap">
+          <table class="d-table">
+            <thead><tr><th>Order ID</th><th>Customer</th><th>Product</th><th>Amount</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>#STK-1021</td><td>Priya Sharma</td><td>Titanium Watch</td><td>₹4,999</td><td><span class="st st-done">Delivered</span></td></tr>
+              <tr><td>#STK-1020</td><td>Rahul Menon</td><td>Air Flow Sneakers</td><td>₹2,799</td><td><span class="st st-ship">Shipped</span></td></tr>
+              <tr><td>#STK-1019</td><td>Anjali Krishnan</td><td>Perfume Set</td><td>₹3,199</td><td><span class="st st-done">Delivered</span></td></tr>
+              <tr><td>#STK-1018</td><td>Karthik M.</td><td>UltraBook Laptop</td><td>₹54,999</td><td><span class="st st-proc">Processing</span></td></tr>
+              <tr><td>#STK-1017</td><td>Deepa R.</td><td>Instant Camera</td><td>₹6,499</td><td><span class="st st-ship">Shipped</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="d-actions">
+          <button class="btn btn-am"    data-404>Manage Products</button>
+          <button class="btn btn-ghost" data-404>View All Users</button>
+          <button class="btn btn-ghost" data-404>Analytics</button>
+          <button class="btn btn-ghost" data-404>Settings</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ════════════════════════════════════════════════════
+       SEPARATE PAGE: 404
+  ════════════════════════════════════════════════════ -->
+  <div class="page" id="pg-notfound">
+    <div class="nf-page">
+      <div class="nf-num">404</div>
+      <h2 class="nf-ttl">Page Not Found</h2>
+      <p class="nf-dsc">Oops! The page you're looking for doesn't exist or is currently unavailable. Let's get you back on track.</p>
+      <div class="nf-btns">
+        <button class="btn btn-ghost" id="go-back">← Go Back</button>
+        <button class="btn btn-v"     id="back-home">Back to Home</button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ════════════════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════════════ -->
+  <footer id="main-footer">
+    <div class="foot-inner">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-logo" data-logo>Stack<em>ly</em></div>
+          <p class="foot-tag">Your one-stop destination for premium products at unbeatable prices. Shop smart. Stack better.</p>
+          <p class="foot-addr">📍 Chinna Thirupathi, Salem,<br>Tamil Nadu, India</p>
+          <div class="foot-socials">
+            <!-- Facebook -->
+            <span class="soc-btn" data-404 title="Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </span>
+            <!-- Instagram -->
+            <span class="soc-btn" data-404 title="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </span>
+            <!-- X / Twitter -->
+            <span class="soc-btn" data-404 title="X / Twitter">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </span>
+            <!-- YouTube -->
+            <span class="soc-btn" data-404 title="YouTube">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#111218"/></svg>
+            </span>
+            <!-- WhatsApp -->
+            <span class="soc-btn" data-404 title="WhatsApp">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+            </span>
+          </div>
+        </div>
+
+        <div class="foot-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a data-nav="home">Home</a></li>
+            <li><a data-nav="#sec-categories">Products</a></li>
+            <li><a data-nav="#sec-about">About Us</a></li>
+            <li><a data-nav="#sec-blog">Blog</a></li>
+            <li><a data-nav="#sec-contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="foot-col">
+          <h4>Customer Care</h4>
+          <ul>
+            <li><a data-404>Track Order</a></li>
+            <li><a data-404>Returns &amp; Refunds</a></li>
+            <li><a data-404>FAQs</a></li>
+            <li><a data-404>Support Center</a></li>
+          </ul>
+        </div>
+
+        <div class="foot-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a data-404>Privacy Policy</a></li>
+            <li><a data-404>Terms of Use</a></li>
+            <li><a data-404>Cookie Policy</a></li>
+            <li><a data-404>Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot-btm">
+        <span>© 2026 Stackly. All rights reserved.</span>
+        <span>Chinna Thirupathi, Salem, Tamil Nadu, India</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ════════════════════════════════════════════════════
+       CART DRAWER
+  ════════════════════════════════════════════════════ -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <div class="cart-title">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        My Cart <span class="cart-hdr-count" id="cart-hdr-count">(0 items)</span>
+      </div>
+      <button class="cart-close" id="cart-close">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+
+    <!-- Empty state -->
+    <div class="cart-empty" id="cart-empty">
+      <div class="cart-empty-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+      </div>
+      <div class="cart-empty-ttl">Your cart is empty</div>
+      <div class="cart-empty-sub">Add items from our collection to get started.</div>
+      <button class="btn btn-v" style="margin-top:20px;width:100%;" id="cart-shop-btn">Browse Products</button>
+    </div>
+
+    <!-- Cart items list -->
+    <div class="cart-items" id="cart-items"></div>
+
+    <!-- Cart footer (shows when items exist) -->
+    <div class="cart-footer" id="cart-footer">
+      <div class="cart-promo">
+        <input type="text" class="cart-promo-inp" placeholder="Enter promo code" id="promo-input">
+        <button class="cart-promo-btn" id="promo-btn">Apply</button>
+      </div>
+      <div class="cart-summary">
+        <div class="cart-row"><span>Subtotal</span><span id="cart-subtotal">₹0</span></div>
+        <div class="cart-row"><span>Delivery</span><span class="cart-free">FREE</span></div>
+        <div class="cart-row cart-discount" id="cart-discount-row" style="display:none;"><span>Discount</span><span id="cart-discount-amt" class="cart-discount-val">-₹0</span></div>
+        <div class="cart-divider"></div>
+        <div class="cart-row cart-total"><span>Total</span><span id="cart-total">₹0</span></div>
+      </div>
+      <button class="btn btn-v btn-full cart-checkout-btn" id="cart-checkout">
+        Proceed to Checkout
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </button>
+      <button class="btn btn-ghost btn-full" style="margin-top:8px;" id="cart-continue">Continue Shopping</button>
+    </div>
+  </div>
+
+</div><!-- /app -->
+
+<script src="app.js"></script>
+</body>
+</html>
